@@ -1,35 +1,36 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.115.0 (04.12.2026)
+## Последняя версия: 0.115.1 (05.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-production-0.115.0.zip) (31,7 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-production-0.115.1.zip) (31,7 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.114.0 | [SHPURA-update-0.114.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.114.0-to-0.115.0.zip) (3,6 МБ) |
-| 0.113.0 | [SHPURA-update-0.113.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.113.0-to-0.115.0.zip) (3,9 МБ) |
-| 0.112.0 | [SHPURA-update-0.112.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.112.0-to-0.115.0.zip) (4,0 МБ) |
-| 0.111.0 | [SHPURA-update-0.111.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.111.0-to-0.115.0.zip) (4,1 МБ) |
-| 0.110.0 | [SHPURA-update-0.110.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.110.0-to-0.115.0.zip) (4,3 МБ) |
-| 0.109.0 | [SHPURA-update-0.109.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.109.0-to-0.115.0.zip) (4,4 МБ) |
-| 0.108.0 | [SHPURA-update-0.108.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.108.0-to-0.115.0.zip) (4,5 МБ) |
-| 0.107.0 | [SHPURA-update-0.107.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.107.0-to-0.115.0.zip) (4,7 МБ) |
-| 0.106.0 | [SHPURA-update-0.106.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.106.0-to-0.115.0.zip) (4,9 МБ) |
-| 0.105.0 | [SHPURA-update-0.105.0-to-0.115.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.0/SHPURA-update-0.105.0-to-0.115.0.zip) (5,0 МБ) |
+| 0.115.0 | [SHPURA-update-0.115.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.115.0-to-0.115.1.zip) (1,4 МБ) |
+| 0.114.0 | [SHPURA-update-0.114.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.114.0-to-0.115.1.zip) (3,6 МБ) |
+| 0.113.0 | [SHPURA-update-0.113.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.113.0-to-0.115.1.zip) (4,0 МБ) |
+| 0.112.0 | [SHPURA-update-0.112.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.112.0-to-0.115.1.zip) (4,0 МБ) |
+| 0.111.0 | [SHPURA-update-0.111.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.111.0-to-0.115.1.zip) (4,1 МБ) |
+| 0.110.0 | [SHPURA-update-0.110.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.110.0-to-0.115.1.zip) (4,4 МБ) |
+| 0.109.0 | [SHPURA-update-0.109.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.109.0-to-0.115.1.zip) (4,4 МБ) |
+| 0.108.0 | [SHPURA-update-0.108.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.108.0-to-0.115.1.zip) (4,5 МБ) |
+| 0.107.0 | [SHPURA-update-0.107.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.107.0-to-0.115.1.zip) (4,7 МБ) |
+| 0.106.0 | [SHPURA-update-0.106.0-to-0.115.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.115.1/SHPURA-update-0.106.0-to-0.115.1.zip) (4,9 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.115.0
+## Что нового в 0.115.1
 
-Цели конверсий без мусора и окно подтверждения, которое всегда помещается на экран.
+Метки на карточках витрины снова видны; проверки перестали мешать друг другу.
 
-- **«Цели конверсий».** В «Реклама → Доступ и кабинеты» блок со списком целей кабинета Google: какие главные, какие второстепенные. Модуль предлагает оставить главной только покупку на сайте, а старые системные цели (звонки и карта умных кампаний 2021 года, подписки и просмотры YouTube, «локальные действия») сделать второстепенными — Performance Max и стратегии будут учиться только на покупках. Кнопки «Согласен / Отменить»; запись через модуль с журналом и проверкой чтением; покупку сделать второстепенной нельзя — модуль отказывает словами. Нужно право «Реклама — деньги».
-- **Окно подтверждения на любом экране.** Длинное окно (например «Изменить расписание» на ноутбуке) уходило за нижний край, и кнопку «Согласен» нельзя было нажать. Теперь окно не выше экрана, текст внутри прокручивается, заголовок и кнопки всегда на виду — во всех окнах подтверждения админки.
+- **Метки на карточке.** С 0.112.0 на витрине не показывалась ни одна метка («Акція», «Рекомендуємо», «Хіт»), хотя сайт присылал их для товаров, а экран настроек показывал их в примере. Карточка рисует ряд меток, только когда сайт сообщает, что показывать есть что (`row`), а сайт этого признака не отдавал. Теперь отдаёт (предел больше нуля и не все метки скрыты), а карточка без признака ряд не прячет. Проверка меток сверяет настоящий ответ сайта.
+- **Проверки без клинчей.** Полный набор давал 20–30 «красных в пачке», которые по одной проходили: проверки в пять потоков правили одни и те же строки настроек и мешали друг другу. Теперь у каждой проверки своя копия настроек; раннер показывает, сколько было взаимоблокировок, а оборванная проверка так и пишет.
 
 ## История версий
 
+- **[0.115.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.115.1)** (05.12.2026) — Метки на карточке; Проверки без клинчей.
 - **[0.115.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.115.0)** (04.12.2026) — «Цели конверсий»; Окно подтверждения на любом экране.
 - **[0.114.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.114.0)** (04.12.2026) — «Изменить ставку»; Значок «−N %» снова читается; «Изменить расписание» по заказам.
 - **[0.113.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.113.0)** (04.12.2026) — Лента уведомлений покупателя; Performance Max показывается; Отзывы на телефоне; Выпуск без сбоев.
@@ -200,7 +201,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.115.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.115.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.115.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.115.1), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
