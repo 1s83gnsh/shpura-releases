@@ -1,38 +1,36 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.123.0 (07.12.2026)
+## Последняя версия: 0.124.0 (07.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-production-0.123.0.zip) (31,9 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-production-0.124.0.zip) (31,9 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.122.0 | [SHPURA-update-0.122.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.122.0-to-0.123.0.zip) (3,6 МБ) |
-| 0.121.0 | [SHPURA-update-0.121.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.121.0-to-0.123.0.zip) (3,7 МБ) |
-| 0.120.0 | [SHPURA-update-0.120.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.120.0-to-0.123.0.zip) (4,0 МБ) |
-| 0.119.0 | [SHPURA-update-0.119.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.119.0-to-0.123.0.zip) (4,4 МБ) |
-| 0.118.0 | [SHPURA-update-0.118.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.118.0-to-0.123.0.zip) (4,4 МБ) |
-| 0.117.0 | [SHPURA-update-0.117.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.117.0-to-0.123.0.zip) (4,5 МБ) |
-| 0.116.0 | [SHPURA-update-0.116.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.116.0-to-0.123.0.zip) (4,5 МБ) |
-| 0.115.1 | [SHPURA-update-0.115.1-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.115.1-to-0.123.0.zip) (4,5 МБ) |
-| 0.115.0 | [SHPURA-update-0.115.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.115.0-to-0.123.0.zip) (4,6 МБ) |
-| 0.114.0 | [SHPURA-update-0.114.0-to-0.123.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.123.0/SHPURA-update-0.114.0-to-0.123.0.zip) (4,6 МБ) |
+| 0.123.0 | [SHPURA-update-0.123.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.123.0-to-0.124.0.zip) (3,4 МБ) |
+| 0.122.0 | [SHPURA-update-0.122.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.122.0-to-0.124.0.zip) (3,7 МБ) |
+| 0.121.0 | [SHPURA-update-0.121.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.121.0-to-0.124.0.zip) (3,9 МБ) |
+| 0.120.0 | [SHPURA-update-0.120.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.120.0-to-0.124.0.zip) (4,1 МБ) |
+| 0.119.0 | [SHPURA-update-0.119.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.119.0-to-0.124.0.zip) (4,3 МБ) |
+| 0.118.0 | [SHPURA-update-0.118.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.118.0-to-0.124.0.zip) (4,4 МБ) |
+| 0.117.0 | [SHPURA-update-0.117.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.117.0-to-0.124.0.zip) (4,5 МБ) |
+| 0.116.0 | [SHPURA-update-0.116.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.116.0-to-0.124.0.zip) (4,5 МБ) |
+| 0.115.1 | [SHPURA-update-0.115.1-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.115.1-to-0.124.0.zip) (4,6 МБ) |
+| 0.115.0 | [SHPURA-update-0.115.0-to-0.124.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.124.0/SHPURA-update-0.115.0-to-0.124.0.zip) (4,6 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.123.0
+## Что нового в 0.124.0
 
-Каждый заказ сайта доходит до Google Ads: реклама снова учится на настоящих покупках
+Роль «Администратор» получает все права магазина, включая новые, сама
 
-- **Тег Google Ads на каждый заказ.** При оформлении и при быстром заказе в Google Ads уходит «Заказ оформлен» с суммой, номером заказа и данными для расширенных конверсий. Раньше Google Ads не видел ни одной покупки с сайта, и товарные кампании учились на корзинах.
-- **Учёт заказов не зависит от cookies.** Теги Google загружаются всегда в режиме согласия: без согласия — без cookies. Метрика и прочие счётчики по-прежнему ждут согласия (решение владельца).
-- **Посадочная с рекламы больше не теряет события.** События первой загрузки страницы раньше уходили до настройки тега и пропадали; теперь ждут её.
-- **«Покупка — тег Google Ads главной целью»** в «Реклама → Цели конверсий»: тег становится главной покупкой с суммой из заказа, импорт GA4 — второстепенным, чтобы заказ не считался дважды; запись с журналом и проверкой чтением, пробный режим кабинета назван словами.
-- **Счётчики:** новый вид «Google Ads — конверсия покупки» (`AW-…/метка`); у тегов Google галочка согласия выключена с пояснением.
+- **Все права — всегда.** Права роли «Все права магазина» вычисляются из каталога прав в момент проверки: новое право появляется у администратора сразу, без миграций и ручной выдачи. Раньше у роли на сайте было 72 права из 77, и владелец упирался в «нет права».
+- **Снять право с этой роли нельзя** — отказ словами; на экране «Роли» права показаны все и закрыты. Обычным ролям новые права по-прежнему выдаются только явно; личный запрет сотруднику сильнее роли.
 
 ## История версий
 
+- **[0.124.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.124.0)** (07.12.2026) — Все права — всегда; Снять право с этой роли нельзя.
 - **[0.123.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.123.0)** (07.12.2026) — Тег Google Ads на каждый заказ; Учёт заказов не зависит от cookies; Посадочная с рекламы больше не теряет события; «Покупка — тег Google Ads главной целью»; Счётчики:.
 - **[0.122.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.122.0)** (07.12.2026) — Единый журнал сообщений; Варианты текста у случая; Повод не старше 7 дней; «Кто подходит сейчас»; Починка:.
 - **[0.121.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.121.0)** (05.12.2026) — Справочник случаев и переменных; Тексты в одном месте; Недельный предел рекламных касаний — настройка; Намеренно:; Согласия покупателя — в одной точке.
@@ -212,7 +210,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.123.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.123.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.124.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.124.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
