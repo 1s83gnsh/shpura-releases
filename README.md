@@ -1,36 +1,39 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.125.0 (07.12.2026)
+## Последняя версия: 0.126.0 (07.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-production-0.125.0.zip) (31,9 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-production-0.126.0.zip) (32,0 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.124.3 | [SHPURA-update-0.124.3-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.124.3-to-0.125.0.zip) (3,5 МБ) |
-| 0.124.1 | [SHPURA-update-0.124.1-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.124.1-to-0.125.0.zip) (4,0 МБ) |
-| 0.124.0 | [SHPURA-update-0.124.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.124.0-to-0.125.0.zip) (4,0 МБ) |
-| 0.123.0 | [SHPURA-update-0.123.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.123.0-to-0.125.0.zip) (4,0 МБ) |
-| 0.122.0 | [SHPURA-update-0.122.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.122.0-to-0.125.0.zip) (4,1 МБ) |
-| 0.121.0 | [SHPURA-update-0.121.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.121.0-to-0.125.0.zip) (4,2 МБ) |
-| 0.120.0 | [SHPURA-update-0.120.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.120.0-to-0.125.0.zip) (4,3 МБ) |
-| 0.119.0 | [SHPURA-update-0.119.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.119.0-to-0.125.0.zip) (4,6 МБ) |
-| 0.118.0 | [SHPURA-update-0.118.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.118.0-to-0.125.0.zip) (4,6 МБ) |
-| 0.117.0 | [SHPURA-update-0.117.0-to-0.125.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.125.0/SHPURA-update-0.117.0-to-0.125.0.zip) (4,7 МБ) |
+| 0.125.0 | [SHPURA-update-0.125.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.125.0-to-0.126.0.zip) (3,8 МБ) |
+| 0.124.3 | [SHPURA-update-0.124.3-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.124.3-to-0.126.0.zip) (3,8 МБ) |
+| 0.124.1 | [SHPURA-update-0.124.1-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.124.1-to-0.126.0.zip) (4,1 МБ) |
+| 0.124.0 | [SHPURA-update-0.124.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.124.0-to-0.126.0.zip) (4,1 МБ) |
+| 0.123.0 | [SHPURA-update-0.123.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.123.0-to-0.126.0.zip) (4,1 МБ) |
+| 0.122.0 | [SHPURA-update-0.122.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.122.0-to-0.126.0.zip) (4,2 МБ) |
+| 0.121.0 | [SHPURA-update-0.121.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.121.0-to-0.126.0.zip) (4,3 МБ) |
+| 0.120.0 | [SHPURA-update-0.120.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.120.0-to-0.126.0.zip) (4,4 МБ) |
+| 0.119.0 | [SHPURA-update-0.119.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.119.0-to-0.126.0.zip) (4,6 МБ) |
+| 0.118.0 | [SHPURA-update-0.118.0-to-0.126.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.126.0/SHPURA-update-0.118.0-to-0.126.0.zip) (4,6 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.125.0
+## Что нового в 0.126.0
 
-Право «Отправлять счёт покупателю на почту», уборка вложений писем, окно повтора на экране почты
+Реклама, этап 1: сигналы корзины и оформления, PMax только по фиду, скрытие старых целей, минус-слова
 
-- **Счёт на почту — только администратор, руководитель и менеджер по работе с клиентами.** Отдельное право; новый шаблон роли «Менеджер по работе с клиентами» — работа с заказами и покупателями плюс отправка счёта, без доступа к реквизитам и кассе.
-- **Вложения писем не копятся.** Файл отправленного письма убирается сразу, у не ушедших — через 30 дней (меняется в «Хранение журналов»); письмо со счётом без файла не уходит пустым.
-- **Окно повтора письма** (60 с) — настройка на экране «Уведомления → Почта».
+- **Больше сигналов для обучения PMax.** Корзина и оформление заказа уходят в Google Ads вторичными целями без суммы; главной целью остаётся покупка — её тег и правило «уходит всегда» не менялись.
+- **PMax только по фиду.** Одним действием выключаются расширение адреса и автосоздание текстов, картинок и видео, а группа объектов показывает весь фид; мастер новой кампании ставит то же самое.
+- **Старые цели скрываются**, кроме главной покупки и двух сигналов: обучение больше не путают звонки, формы и импорт GA4. Скрытие обратимо.
+- **Минус-слова** из настройки «Реклама → Настройки» (9 слов по умолчанию); чужие и ручные слова кампании не трогаются.
+- Каждое действие проходит через «Согласен» с пробой (Google проверяет запрос без записи), журналом и проверкой чтением; блок «Согласен» стал одним на все действия модуля.
 
 ## История версий
 
+- **[0.126.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.126.0)** (07.12.2026) — Больше сигналов для обучения PMax; PMax только по фиду; Старые цели скрываются; Минус-слова.
 - **[0.125.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.125.0)** (07.12.2026) — Счёт на почту — только администратор, руководитель и менеджер по работе с клиентами; Вложения писем не копятся; Окно повтора письма.
 - **[0.124.3](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.124.3)** (07.12.2026) — Почему новый номер; Проверка счёта не уводит на главную; Счёт в личном кабинете; Счёт на почту из админки; Почта на оформлении.
 - **[0.124.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.124.1)** (07.12.2026) — «Разрешить» на экране подключения ИИ-клиента больше не отвечает «нет права».
@@ -214,7 +217,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.125.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.125.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.126.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.126.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
