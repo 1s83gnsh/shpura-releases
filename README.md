@@ -1,42 +1,48 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.133.1 (09.12.2026)
+## Последняя версия: 0.134.0 (09.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-production-0.133.1.zip) (35,0 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-production-0.134.0.zip) (35,0 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.133.0 | [SHPURA-update-0.133.0-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.133.0-to-0.133.1.zip) (2,7 МБ) |
-| 0.132.1 | [SHPURA-update-0.132.1-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.132.1-to-0.133.1.zip) (3,0 МБ) |
-| 0.132.0 | [SHPURA-update-0.132.0-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.132.0-to-0.133.1.zip) (2,9 МБ) |
-| 0.131.1 | [SHPURA-update-0.131.1-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.131.1-to-0.133.1.zip) (3,7 МБ) |
-| 0.131.0 | [SHPURA-update-0.131.0-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.131.0-to-0.133.1.zip) (3,8 МБ) |
-| 0.130.1 | [SHPURA-update-0.130.1-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.130.1-to-0.133.1.zip) (3,8 МБ) |
-| 0.130.0 | [SHPURA-update-0.130.0-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.130.0-to-0.133.1.zip) (3,8 МБ) |
-| 0.129.0 | [SHPURA-update-0.129.0-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.129.0-to-0.133.1.zip) (3,8 МБ) |
-| 0.128.2 | [SHPURA-update-0.128.2-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.128.2-to-0.133.1.zip) (4,1 МБ) |
-| 0.128.1 | [SHPURA-update-0.128.1-to-0.133.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.133.1/SHPURA-update-0.128.1-to-0.133.1.zip) (4,2 МБ) |
+| 0.133.1 | [SHPURA-update-0.133.1-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.133.1-to-0.134.0.zip) (3,5 МБ) |
+| 0.133.0 | [SHPURA-update-0.133.0-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.133.0-to-0.134.0.zip) (3,5 МБ) |
+| 0.132.1 | [SHPURA-update-0.132.1-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.132.1-to-0.134.0.zip) (3,7 МБ) |
+| 0.132.0 | [SHPURA-update-0.132.0-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.132.0-to-0.134.0.zip) (3,7 МБ) |
+| 0.131.1 | [SHPURA-update-0.131.1-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.131.1-to-0.134.0.zip) (3,8 МБ) |
+| 0.131.0 | [SHPURA-update-0.131.0-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.131.0-to-0.134.0.zip) (3,8 МБ) |
+| 0.130.1 | [SHPURA-update-0.130.1-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.130.1-to-0.134.0.zip) (3,8 МБ) |
+| 0.130.0 | [SHPURA-update-0.130.0-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.130.0-to-0.134.0.zip) (3,8 МБ) |
+| 0.129.0 | [SHPURA-update-0.129.0-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.129.0-to-0.134.0.zip) (3,8 МБ) |
+| 0.128.2 | [SHPURA-update-0.128.2-to-0.134.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.134.0/SHPURA-update-0.128.2-to-0.134.0.zip) (4,1 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.133.1
+## Что нового в 0.134.0
 
-**Главная на телефоне Android не прыгает при первом заходе.** Раньше после загрузки страницы
-над шапкой появлялась плашка «установите приложение», и вся главная съезжала вниз. Теперь
-место под плашку занято заранее: сдвиг на телефоне почти пропал (0,07 → 0,002 на 390 пикселей).
-Плашка осталась прежней высоты. Если ответ сервера не пришёл, зарезервированное место
-снимается и пустой полосы не остаётся; на iPhone, компьютере, в приложении и в Telegram
-место не резервируется.
+**Цена ниже закупки поднимается сама при обновлении прайса.** Если после обновления прайса
+поставщика розница товара оказывается равна закупке или ниже её, цена ставится «закупка плюс
+наценка» (по умолчанию 48 %, та же наценка, что в настройках поставщика) с обычным округлением.
+Предел «не больше 50 % за раз» для такого случая не мешает: раньше клей ПВА за 21 ₴ при закупке
+27,5 ₴ оставался в убытке именно из-за этого предела. Цена пишется прежним путём с записью в
+журнал товара, акции сохраняются, а предпросмотр загрузки показывает то же, что потом
+проведётся.
 
-**«Похож на бизнес» стал точнее.** Оплата на счёт считается признаком бизнеса, только если
-у плательщика указан ЄДРПОУ (8 цифр) или ІПН (10 цифр). Раньше любой банковский перевод,
-в том числе от частных лиц с площадок, делал покупателя «похожим»: на тестовых данных
-вместо 1193 покупателей остался 1, у которого есть код.
+**Страховка от ошибок единиц.** Если закупка выше цены более чем в 3 раза, цена не
+меняется, а в отчёте появляется строка «возможно, разные единицы: закупка X, цена Y —
+проверьте»: так отличаются штука и упаковка или ошибочно привязанная строка поставщика. Правило
+не срабатывает для прайса не в гривне и если у товара есть более дешёвое действующее
+предложение другого поставщика.
+
+Включается и настраивается в «Настройки → Магазин → Цена ниже закупки» (выключатель и порог
+страховки, по умолчанию включено и 3).
 
 ## История версий
 
+- **[0.134.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.134.0)** (09.12.2026) — Цена ниже закупки поднимается сама при обновлении прайса; Страховка от ошибок единиц.
 - **[0.133.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.133.1)** (09.12.2026) — Главная на телефоне Android не прыгает при первом заходе; «Похож на бизнес» стал точнее.
 - **[0.133.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.133.0)** (09.12.2026) — В кабинете покупателя появился раздел «Куплені товари».
 - **[0.132.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.132.1)** (09.12.2026) — Логотип и фото в каталоге грузятся быстрее.
@@ -236,7 +242,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.133.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.133.1), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.134.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.134.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
