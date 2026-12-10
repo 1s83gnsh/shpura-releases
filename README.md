@@ -1,41 +1,47 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.137.0 (10.12.2026)
+## Последняя версия: 0.138.0 (10.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-production-0.137.0.zip) (35,0 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-production-0.138.0.zip) (35,1 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.136.1 | [SHPURA-update-0.136.1-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.136.1-to-0.137.0.zip) (3,6 МБ) |
-| 0.136.0 | [SHPURA-update-0.136.0-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.136.0-to-0.137.0.zip) (3,6 МБ) |
-| 0.135.0 | [SHPURA-update-0.135.0-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.135.0-to-0.137.0.zip) (4,0 МБ) |
-| 0.134.0 | [SHPURA-update-0.134.0-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.134.0-to-0.137.0.zip) (4,0 МБ) |
-| 0.133.1 | [SHPURA-update-0.133.1-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.133.1-to-0.137.0.zip) (4,1 МБ) |
-| 0.133.0 | [SHPURA-update-0.133.0-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.133.0-to-0.137.0.zip) (4,1 МБ) |
-| 0.132.1 | [SHPURA-update-0.132.1-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.132.1-to-0.137.0.zip) (4,1 МБ) |
-| 0.132.0 | [SHPURA-update-0.132.0-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.132.0-to-0.137.0.zip) (4,1 МБ) |
-| 0.131.1 | [SHPURA-update-0.131.1-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.131.1-to-0.137.0.zip) (4,2 МБ) |
-| 0.131.0 | [SHPURA-update-0.131.0-to-0.137.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.137.0/SHPURA-update-0.131.0-to-0.137.0.zip) (4,2 МБ) |
+| 0.137.0 | [SHPURA-update-0.137.0-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.137.0-to-0.138.0.zip) (3,8 МБ) |
+| 0.136.1 | [SHPURA-update-0.136.1-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.136.1-to-0.138.0.zip) (3,8 МБ) |
+| 0.136.0 | [SHPURA-update-0.136.0-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.136.0-to-0.138.0.zip) (3,9 МБ) |
+| 0.135.0 | [SHPURA-update-0.135.0-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.135.0-to-0.138.0.zip) (4,0 МБ) |
+| 0.134.0 | [SHPURA-update-0.134.0-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.134.0-to-0.138.0.zip) (4,1 МБ) |
+| 0.133.1 | [SHPURA-update-0.133.1-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.133.1-to-0.138.0.zip) (4,2 МБ) |
+| 0.133.0 | [SHPURA-update-0.133.0-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.133.0-to-0.138.0.zip) (4,2 МБ) |
+| 0.132.1 | [SHPURA-update-0.132.1-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.132.1-to-0.138.0.zip) (4,1 МБ) |
+| 0.132.0 | [SHPURA-update-0.132.0-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.132.0-to-0.138.0.zip) (4,2 МБ) |
+| 0.131.1 | [SHPURA-update-0.131.1-to-0.138.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.138.0/SHPURA-update-0.131.1-to-0.138.0.zip) (4,3 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.137.0
+## Что нового в 0.138.0
 
-**«Настройки → Telegram» стали понятными.** Раньше всё лежало одной длинной лентой, а бот выбирался переключателем внизу,
-и без подсказки было не догадаться, чьи настройки открыты. Теперь сверху карточки ботов, ниже крупно видно выбранного, а
-настройки разложены по смыслу: состояние, подключение, вход, группы, описание, служебное. Редкие и опасные действия
-свёрнуты. Если ботов станет больше четырёх, вместо карточек появится список с поиском; на телефоне бот выбирается из шторки.
+**Появился экран «Кто подключён»** («Настройки → Telegram»): все сотрудники и покупатели, связанные с ботами, одним списком —
+с поиском, отбором, сортировкой и карточкой событий без текстов переписки. Сверху видно, что требует внимания: много
+сообщений подряд, неудачные входы, новые подключения. Отключить можно одного или нескольких, перед этим экран называет их
+поимённо. Себя и людей с правами шире своих отключить нельзя; отключение пишется в журнал.
 
-**Вход сотрудников через Telegram настраивается по четырём шагам** с готовыми адресами и кнопкой «Скопировать»; поля
-названы так же, как в BotFather.
+**Отключение гасит и выданные коды привязки:** старый код позволял вернуть вход без пароля.
 
-**Журнал бота стал рабочим списком:** поиск, отбор, сортировка, выбор строк, «Выгрузить отмеченные», по десять строк на
-странице с вариантом «все». Номера чатов покупателей и в файле видны только тремя знаками.
+**Тихие часы приложения сотрудников сохраняются без секунд.**
+
+**Список сотрудников в «Настройки → Telegram → Боты» стал обычным списком:** поиск по имени, отбор «привязан / нет»,
+сортировка, по 10 на странице и выгрузка отмеченных. Подпись больше не называет всех сотрудников привязанными — она
+говорит, сколько их всего и сколько подключили Telegram.
+
+**Шапка журнала бота собрана в одну ровную строку.** Номер чата ищется общим поиском, у двух дат появились подписи
+«Период: с / по».
 
 ## История версий
 
+- **[0.138.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.138.0)** (10.12.2026) — Появился экран «Кто подключён»; Отключение гасит и выданные коды привязки:; Тихие часы приложения сотрудников сохраняются без секунд; Список сотрудников в «Настройки → Telegram → Боты» стал обычным списком:; Шапка журнала бота собрана в одну ровную строку.
 - **[0.137.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.137.0)** (10.12.2026) — «Настройки → Telegram» стали понятными; Вход сотрудников через Telegram настраивается по четырём шагам; Журнал бота стал рабочим списком:.
 - **[0.136.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.136.1)** (09.12.2026) — График работы снова сохраняется; «Единица закупки» не советует число, в котором не уверена.
 - **[0.136.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.136.0)** (09.12.2026) — Опт теперь по решению владельца от 8 декабря; Решение по упаковке поставщика теперь принимается на экране; Письма «Cron» на почту сайта больше не приходят каждую минуту; Подготовка для Риддика.
@@ -240,7 +246,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.137.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.137.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.138.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.138.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
