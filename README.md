@@ -1,32 +1,33 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.162.0 (17.12.2026)
+## Последняя версия: 0.163.0 (18.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-production-0.162.0.zip) (36,0 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-production-0.163.0.zip) (36,0 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.161.0 | [SHPURA-update-0.161.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.161.0-to-0.162.0.zip) (1,4 МБ) |
-| 0.160.0 | [SHPURA-update-0.160.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.160.0-to-0.162.0.zip) (2,3 МБ) |
-| 0.159.0 | [SHPURA-update-0.159.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.159.0-to-0.162.0.zip) (3,7 МБ) |
-| 0.158.0 | [SHPURA-update-0.158.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.158.0-to-0.162.0.zip) (4,1 МБ) |
-| 0.157.0 | [SHPURA-update-0.157.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.157.0-to-0.162.0.zip) (4,4 МБ) |
-| 0.156.0 | [SHPURA-update-0.156.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.156.0-to-0.162.0.zip) (4,5 МБ) |
-| 0.155.0 | [SHPURA-update-0.155.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.155.0-to-0.162.0.zip) (4,5 МБ) |
-| 0.154.0 | [SHPURA-update-0.154.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.154.0-to-0.162.0.zip) (4,6 МБ) |
-| 0.153.0 | [SHPURA-update-0.153.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.153.0-to-0.162.0.zip) (4,9 МБ) |
-| 0.152.0 | [SHPURA-update-0.152.0-to-0.162.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.162.0/SHPURA-update-0.152.0-to-0.162.0.zip) (5,0 МБ) |
+| 0.162.0 | [SHPURA-update-0.162.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.162.0-to-0.163.0.zip) (922,6 КБ) |
+| 0.161.0 | [SHPURA-update-0.161.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.161.0-to-0.163.0.zip) (1,6 МБ) |
+| 0.160.0 | [SHPURA-update-0.160.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.160.0-to-0.163.0.zip) (2,5 МБ) |
+| 0.159.0 | [SHPURA-update-0.159.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.159.0-to-0.163.0.zip) (3,8 МБ) |
+| 0.158.0 | [SHPURA-update-0.158.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.158.0-to-0.163.0.zip) (4,2 МБ) |
+| 0.157.0 | [SHPURA-update-0.157.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.157.0-to-0.163.0.zip) (4,5 МБ) |
+| 0.156.0 | [SHPURA-update-0.156.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.156.0-to-0.163.0.zip) (4,6 МБ) |
+| 0.155.0 | [SHPURA-update-0.155.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.155.0-to-0.163.0.zip) (4,6 МБ) |
+| 0.154.0 | [SHPURA-update-0.154.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.154.0-to-0.163.0.zip) (4,7 МБ) |
+| 0.153.0 | [SHPURA-update-0.153.0-to-0.163.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.163.0/SHPURA-update-0.153.0-to-0.163.0.zip) (4,9 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.162.0
+## Что нового в 0.163.0
 
-**Заглушка под плашку и полосу приложения учитывает язык страницы.** Пока страница главной грузится, сайт резервирует место под верхние полосы, чтобы текст не прыгал. Это место запоминается в браузере, и после переключения uk/ru мог встать резерв неверной высоты — страница сдвигалась. Теперь вместе с высотой запоминается язык, и заглушка рисуется только если он совпал; старые записи без языка один раз не дают заглушки и перезаписываются. Поведение скрипта заглушки закреплено тестом на подставных хранилищах браузера (обе полосы, закрытая полоса, истёкшая плашка, другой язык, мусор в записи).
+**Помощник и подключённые инструменты могут читать безопасные настройки и состояние «Акции в браузер».** Два новых инструмента только на чтение. «Безопасные настройки» показывают переключатели блоков, режим проекта (рабочий или тестовый — тот, что действует на самом деле), пороги и время по белому списку из 32 пунктов; токенов, ключей и адресов там нет, значение неподходящего типа не показывается вовсе. «Акция в браузер» показывает, включена ли отправка, в каком режиме проект, предел в неделю, время отправки и сколько подписчиков получат акцию (всего, дали согласие, отсечено по причинам) — тем же счётом, что и экран; слов подтверждения и текстов акций в ответе нет. Инструменты видны только подключённым инструментам с правами на чтение настроек и маркетинга и не попадают в панель помощника и в Telegram. Проверка сначала заведена на заведомую поломку: добавить в список секретный ключ, запись в настройки или сырой режим — проверка краснеет.
 
 ## История версий
 
+- **[0.163.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.163.0)** (18.12.2026) — Помощник и подключённые инструменты могут читать безопасные настройки и состояние «Акции в браузер».
 - **[0.162.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.162.0)** (17.12.2026) — Заглушка под плашку и полосу приложения учитывает язык страницы.
 - **[0.161.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.161.0)** (17.12.2026) — Подпись о возврате говорит так же, как правило магазина; Красная кнопка в окнах подтверждения.
 - **[0.160.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.160.0)** (17.12.2026) — Баннеры главной: один формат на телефоне; Подсказка про приложение у помощника выключена по умолчанию; Рабочие чаты Telegram: экран и справка; Экран обновления; Хвосты ревью; Проверки.
@@ -260,7 +261,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.162.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.162.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.163.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.163.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
