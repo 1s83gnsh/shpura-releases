@@ -1,32 +1,33 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.169.1 (19.12.2026)
+## Последняя версия: 0.169.2 (19.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-production-0.169.1.zip) (36,2 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-production-0.169.2.zip) (36,2 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.169.0 | [SHPURA-update-0.169.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.169.0-to-0.169.1.zip) (727,8 КБ) |
-| 0.168.0 | [SHPURA-update-0.168.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.168.0-to-0.169.1.zip) (4,4 МБ) |
-| 0.167.0 | [SHPURA-update-0.167.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.167.0-to-0.169.1.zip) (4,6 МБ) |
-| 0.166.0 | [SHPURA-update-0.166.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.166.0-to-0.169.1.zip) (4,8 МБ) |
-| 0.165.0 | [SHPURA-update-0.165.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.165.0-to-0.169.1.zip) (4,8 МБ) |
-| 0.164.0 | [SHPURA-update-0.164.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.164.0-to-0.169.1.zip) (5,1 МБ) |
-| 0.163.0 | [SHPURA-update-0.163.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.163.0-to-0.169.1.zip) (5,1 МБ) |
-| 0.162.0 | [SHPURA-update-0.162.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.162.0-to-0.169.1.zip) (5,1 МБ) |
-| 0.161.0 | [SHPURA-update-0.161.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.161.0-to-0.169.1.zip) (5,1 МБ) |
-| 0.160.0 | [SHPURA-update-0.160.0-to-0.169.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.1/SHPURA-update-0.160.0-to-0.169.1.zip) (5,1 МБ) |
+| 0.169.1 | [SHPURA-update-0.169.1-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.169.1-to-0.169.2.zip) (714,0 КБ) |
+| 0.169.0 | [SHPURA-update-0.169.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.169.0-to-0.169.2.zip) (731,3 КБ) |
+| 0.168.0 | [SHPURA-update-0.168.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.168.0-to-0.169.2.zip) (4,4 МБ) |
+| 0.167.0 | [SHPURA-update-0.167.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.167.0-to-0.169.2.zip) (4,6 МБ) |
+| 0.166.0 | [SHPURA-update-0.166.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.166.0-to-0.169.2.zip) (4,8 МБ) |
+| 0.165.0 | [SHPURA-update-0.165.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.165.0-to-0.169.2.zip) (4,8 МБ) |
+| 0.164.0 | [SHPURA-update-0.164.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.164.0-to-0.169.2.zip) (5,1 МБ) |
+| 0.163.0 | [SHPURA-update-0.163.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.163.0-to-0.169.2.zip) (5,1 МБ) |
+| 0.162.0 | [SHPURA-update-0.162.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.162.0-to-0.169.2.zip) (5,1 МБ) |
+| 0.161.0 | [SHPURA-update-0.161.0-to-0.169.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.169.2/SHPURA-update-0.161.0-to-0.169.2.zip) (5,1 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.169.1
+## Что нового в 0.169.2
 
-**Название новой позиции: цвет и размер.** После «Довести название» у ручки цвет вставал сразу после вида и по-украински («синій»), а у скотча размер выходил дважды. Теперь цвет приводится к русскому слову с сохранением рода и числа и ставится после бренда по общей формуле (как у соседних ручек: «Ручка шариковая Buromax BLOOM синяя 0.7»), размер и число из вида переходят в характеристики один раз, повтор подряд сливается. Обычные названия не портятся: «Папка на 2 кольца» остаётся целой, русские падежи в характеристиках («с белым основанием») не трогаются, голые числа не сливаются. Повторное «Довести название» пересобирает уже заведённый товар из сохранённого разбора, не трогая правки человека.
+**Название новой позиции: повторная доводка и цвет чернил.** Вид товара, записанный самой кнопкой «Довести название», больше не считается выбором человека: повторное нажатие после выхода исправлений пересобирает и вид, и название (выбранный человеком вид по-прежнему не трогается). Цвет чернил и корпуса, пришедший украинским словом со страницы производителя («Синій»), в русском названии приводится к русскому слову с родом по типу товара («Ручка шариковая Buromax BLOOM синяя»); русские слова («золотистый», «серебристый») и русские косвенные падежи не меняются, украинское название остаётся украинским.
 
 ## История версий
 
+- **[0.169.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.169.2)** (19.12.2026) — Название новой позиции: повторная доводка и цвет чернил.
 - **[0.169.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.169.1)** (19.12.2026) — Название новой позиции: цвет и размер.
 - **[0.169.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.169.0)** (19.12.2026) — Название новой позиции поставщика — по стандарту сразу; «Посмотреть» до «Показать на сайте»; Помощник админки исполняет по правам; Рекламный класс товара — в допуске (выключено); Поведение покупателей: предложения по Clarity; Search Console: проверка адреса (только чтение); Испытательный срок единицы привязки поставщика (выключен); Починка.
 - **[0.168.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.168.0)** (18.12.2026) — Рабочие чаты Telegram; Рекламный класс товара; Метка класса в фиде Google (выключена); «Мой товар»; Ежедневная сверка списка покупателей для Google; Снять накладную с заказа.
@@ -268,7 +269,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.169.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.169.1), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.169.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.169.2), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
