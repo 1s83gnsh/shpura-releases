@@ -1,32 +1,33 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.173.4 (24.12.2026)
+## Последняя версия: 0.173.5 (24.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-production-0.173.4.zip) (36,5 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-production-0.173.5.zip) (36,5 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.173.3 | [SHPURA-update-0.173.3-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.173.3-to-0.173.4.zip) (710,0 КБ) |
-| 0.173.1 | [SHPURA-update-0.173.1-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.173.1-to-0.173.4.zip) (732,3 КБ) |
-| 0.173.0 | [SHPURA-update-0.173.0-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.173.0-to-0.173.4.zip) (3,8 МБ) |
-| 0.172.8 | [SHPURA-update-0.172.8-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.8-to-0.173.4.zip) (4,5 МБ) |
-| 0.172.7 | [SHPURA-update-0.172.7-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.7-to-0.173.4.zip) (4,7 МБ) |
-| 0.172.6 | [SHPURA-update-0.172.6-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.6-to-0.173.4.zip) (4,8 МБ) |
-| 0.172.5 | [SHPURA-update-0.172.5-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.5-to-0.173.4.zip) (4,8 МБ) |
-| 0.172.4 | [SHPURA-update-0.172.4-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.4-to-0.173.4.zip) (4,9 МБ) |
-| 0.172.3 | [SHPURA-update-0.172.3-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.3-to-0.173.4.zip) (4,8 МБ) |
-| 0.172.2 | [SHPURA-update-0.172.2-to-0.173.4.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.4/SHPURA-update-0.172.2-to-0.173.4.zip) (4,8 МБ) |
+| 0.173.4 | [SHPURA-update-0.173.4-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.173.4-to-0.173.5.zip) (704,5 КБ) |
+| 0.173.3 | [SHPURA-update-0.173.3-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.173.3-to-0.173.5.zip) (726,8 КБ) |
+| 0.173.1 | [SHPURA-update-0.173.1-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.173.1-to-0.173.5.zip) (749,1 КБ) |
+| 0.173.0 | [SHPURA-update-0.173.0-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.173.0-to-0.173.5.zip) (3,8 МБ) |
+| 0.172.8 | [SHPURA-update-0.172.8-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.172.8-to-0.173.5.zip) (4,5 МБ) |
+| 0.172.7 | [SHPURA-update-0.172.7-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.172.7-to-0.173.5.zip) (4,7 МБ) |
+| 0.172.6 | [SHPURA-update-0.172.6-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.172.6-to-0.173.5.zip) (4,8 МБ) |
+| 0.172.5 | [SHPURA-update-0.172.5-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.172.5-to-0.173.5.zip) (4,8 МБ) |
+| 0.172.4 | [SHPURA-update-0.172.4-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.172.4-to-0.173.5.zip) (4,9 МБ) |
+| 0.172.3 | [SHPURA-update-0.172.3-to-0.173.5.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.173.5/SHPURA-update-0.172.3-to-0.173.5.zip) (4,8 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.173.4
+## Что нового в 0.173.5
 
-Названия товаров не повторяют размер, листы и цвета, если они уже есть в исходном названии. После того как карточки получили характеристики с сайтов производителей, сборка названия дописывала величину ещё раз с другим числом: «Этикетки А4 105 х 74 … 105 х 74.6 мм», «Блок … 90 х 90 … 90 х 90 х 90 мм», «4 цвета х 25 листов … 100 листов». Теперь величина из характеристики не пишется, если в исходном названии уже есть величина того же смысла. Толщина линии ручки снимается из исходного названия и тогда, когда записана с единицей («0.7 мм», «0,7 мм»), — «синяя 0.7 0.7 мм» больше не получается.
+Названия новинок читаются правильно в двух местах, где раньше спотыкались. «Мини-датер» теперь мужского рода: программа принимала «мини» за главное слово и писала «Мини-датер пластмассовые … синие». Число листов склоняется: было «64 листов», стало «64 листа», «1 лист», «100 листов» (по-украински «64 аркуші»). Правило лежит и в базе магазина, поэтому его правит миграция — только там, где окончание осталось прежним.
 
 ## История версий
 
+- **[0.173.5](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.173.5)** (24.12.2026) — подробности на странице выпуска.
 - **[0.173.4](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.173.4)** (24.12.2026) — подробности на странице выпуска.
 - **[0.173.3](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.173.3)** (24.12.2026) — В Telegram-карточке «Готовые новые товары» — названия, как они встанут на сайт; Ручки из прайса получают толщину линии с единицей и цвет чернил; В названиях новинок нет обрывков сокращений поставщика.
 - **[0.173.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.173.1)** (24.12.2026) — Названия товаров согласованы по роду и без повторов; На полках главной — только товары в наличии; «Сохранить» в карточке товара больше не глохнет молча.
@@ -284,7 +285,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.173.4](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.173.4), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.173.5](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.173.5), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
