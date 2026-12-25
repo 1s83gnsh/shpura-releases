@@ -1,32 +1,33 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.175.2 (25.12.2026)
+## Последняя версия: 0.175.3 (25.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-production-0.175.2.zip) (36,5 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-production-0.175.3.zip) (36,5 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.175.1 | [SHPURA-update-0.175.1-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.175.1-to-0.175.2.zip) (694,0 КБ) |
-| 0.175.0 | [SHPURA-update-0.175.0-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.175.0-to-0.175.2.zip) (878,8 КБ) |
-| 0.174.0 | [SHPURA-update-0.174.0-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.174.0-to-0.175.2.zip) (3,6 МБ) |
-| 0.173.5 | [SHPURA-update-0.173.5-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.173.5-to-0.175.2.zip) (3,9 МБ) |
-| 0.173.4 | [SHPURA-update-0.173.4-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.173.4-to-0.175.2.zip) (3,9 МБ) |
-| 0.173.3 | [SHPURA-update-0.173.3-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.173.3-to-0.175.2.zip) (4,0 МБ) |
-| 0.173.1 | [SHPURA-update-0.173.1-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.173.1-to-0.175.2.zip) (4,0 МБ) |
-| 0.173.0 | [SHPURA-update-0.173.0-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.173.0-to-0.175.2.zip) (4,1 МБ) |
-| 0.172.8 | [SHPURA-update-0.172.8-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.172.8-to-0.175.2.zip) (4,6 МБ) |
-| 0.172.7 | [SHPURA-update-0.172.7-to-0.175.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.2/SHPURA-update-0.172.7-to-0.175.2.zip) (4,9 МБ) |
+| 0.175.2 | [SHPURA-update-0.175.2-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.175.2-to-0.175.3.zip) (695,9 КБ) |
+| 0.175.1 | [SHPURA-update-0.175.1-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.175.1-to-0.175.3.zip) (701,4 КБ) |
+| 0.175.0 | [SHPURA-update-0.175.0-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.175.0-to-0.175.3.zip) (886,1 КБ) |
+| 0.174.0 | [SHPURA-update-0.174.0-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.174.0-to-0.175.3.zip) (3,6 МБ) |
+| 0.173.5 | [SHPURA-update-0.173.5-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.173.5-to-0.175.3.zip) (3,9 МБ) |
+| 0.173.4 | [SHPURA-update-0.173.4-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.173.4-to-0.175.3.zip) (3,9 МБ) |
+| 0.173.3 | [SHPURA-update-0.173.3-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.173.3-to-0.175.3.zip) (4,0 МБ) |
+| 0.173.1 | [SHPURA-update-0.173.1-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.173.1-to-0.175.3.zip) (4,0 МБ) |
+| 0.173.0 | [SHPURA-update-0.173.0-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.173.0-to-0.175.3.zip) (4,1 МБ) |
+| 0.172.8 | [SHPURA-update-0.172.8-to-0.175.3.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.175.3/SHPURA-update-0.172.8-to-0.175.3.zip) (4,6 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.175.2
+## Что нового в 0.175.3
 
-**Цены моделей OpenCode Go встают и у уже заведённых моделей.** 0.175.1 научил разбор читать цену OpenCode Go, но 41 модель уже лежала в справочнике с ценой 0 и умением «текст», а обновление списка у известных моделей их не меняло. Теперь обновление дополняет то, чего в записи нет: пустые цену и контекст, умения «текст», записанные по умолчанию. Заполненное человеком не меняется.
+**«1 л.» у геля и мыла — литр, а не «1 лист».** Разбор строки прайса читал любое «N л.» как число листов, и в названии жидкостей появлялось ложное «1 лист», а у степлера «на 12 л.» — число листов товара. Теперь у жидкостей «л» и «л.» — объём, «на N л.» листами товара не считается; тетради и блоки читаются как раньше.
 
 ## История версий
 
+- **[0.175.3](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.175.3)** (25.12.2026) — «1 л.» у геля и мыла — литр, а не «1 лист».
 - **[0.175.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.175.2)** (25.12.2026) — Цены моделей OpenCode Go встают и у уже заведённых моделей.
 - **[0.175.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.175.1)** (25.12.2026) — Цены и умения моделей OpenCode Go; Русская карточка новинки без украинских слов.
 - **[0.175.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.175.0)** (24.12.2026) — Четыре уровня в «Основных моделях»; Новые модели GPT работают, усилие рассуждения — «среднее»; Подключение OpenCode Go.
@@ -289,7 +290,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.175.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.175.2), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.175.3](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.175.3), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
