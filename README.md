@@ -1,34 +1,35 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.180.0 (27.12.2026)
+## Последняя версия: 0.180.1 (27.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-production-0.180.0.zip) (36,5 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-production-0.180.1.zip) (36,5 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.179.0 | [SHPURA-update-0.179.0-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.179.0-to-0.180.0.zip) (1,4 МБ) |
-| 0.178.2 | [SHPURA-update-0.178.2-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.178.2-to-0.180.0.zip) (4,7 МБ) |
-| 0.178.1 | [SHPURA-update-0.178.1-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.178.1-to-0.180.0.zip) (4,7 МБ) |
-| 0.178.0 | [SHPURA-update-0.178.0-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.178.0-to-0.180.0.zip) (4,8 МБ) |
-| 0.176.0 | [SHPURA-update-0.176.0-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.176.0-to-0.180.0.zip) (16,5 МБ) |
-| 0.175.4 | [SHPURA-update-0.175.4-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.175.4-to-0.180.0.zip) (16,5 МБ) |
-| 0.175.3 | [SHPURA-update-0.175.3-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.175.3-to-0.180.0.zip) (16,5 МБ) |
-| 0.175.2 | [SHPURA-update-0.175.2-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.175.2-to-0.180.0.zip) (16,5 МБ) |
-| 0.175.1 | [SHPURA-update-0.175.1-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.175.1-to-0.180.0.zip) (16,5 МБ) |
-| 0.175.0 | [SHPURA-update-0.175.0-to-0.180.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.0/SHPURA-update-0.175.0-to-0.180.0.zip) (16,5 МБ) |
+| 0.180.0 | [SHPURA-update-0.180.0-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.180.0-to-0.180.1.zip) (558,2 КБ) |
+| 0.179.0 | [SHPURA-update-0.179.0-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.179.0-to-0.180.1.zip) (1,4 МБ) |
+| 0.178.2 | [SHPURA-update-0.178.2-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.178.2-to-0.180.1.zip) (4,7 МБ) |
+| 0.178.1 | [SHPURA-update-0.178.1-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.178.1-to-0.180.1.zip) (4,8 МБ) |
+| 0.178.0 | [SHPURA-update-0.178.0-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.178.0-to-0.180.1.zip) (4,8 МБ) |
+| 0.176.0 | [SHPURA-update-0.176.0-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.176.0-to-0.180.1.zip) (16,5 МБ) |
+| 0.175.4 | [SHPURA-update-0.175.4-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.175.4-to-0.180.1.zip) (16,6 МБ) |
+| 0.175.3 | [SHPURA-update-0.175.3-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.175.3-to-0.180.1.zip) (16,5 МБ) |
+| 0.175.2 | [SHPURA-update-0.175.2-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.175.2-to-0.180.1.zip) (16,5 МБ) |
+| 0.175.1 | [SHPURA-update-0.175.1-to-0.180.1.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.180.1/SHPURA-update-0.175.1-to-0.180.1.zip) (16,5 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.180.0
+## Что нового в 0.180.1
 
-**Сайт готов выписывать накладную «Новой Почты» без двойных ТТН и без зависшего «Выписываем…».** Сервер умеет принимать выписку заданием: ответ сразу, сама выписка — не дольше трёх минут. Если «Новая Почта» не ответила, сайт сам ищет у неё накладную этого заказа и подхватывает её, а вторую не создаёт; пока ответ ещё может прийти, повторно выписать нельзя, и человек видит, до какого времени ждать; две выписки с двух устройств дают одну накладную. Кнопки админки и приложения сотрудников переходят на этот путь отдельными выпусками, до того выписка идёт как раньше. Уже сейчас после выписки накладной с товаром заказ сайта или ручной сам переходит в «К отправке».
+**В справочнике товаров появились характеристики, которые есть у продавца Rozetka.** Тридцать шесть новых характеристик канцтоваров и хозтоваров названы так же, как у Rozetka, — по ним карточки старых товаров получат свои данные. В названия товаров они не попадают.
 
-**Названия товаров точнее.** Набор «ассорти», который продаётся по одной штуке, называется одной штукой, а не набором. Дюймы и футы в названиях переводятся в сантиметры. Можно отметить, что на фото товара несколько штук, хотя продаётся одна.
+**У ручек и стержней появилась «Толщина линии письма».** В названии остаётся размер наконечника (0.5, 0.7 мм), а толщина линии, которой пишет ручка, хранится в карточке отдельно и название не меняет.
 
 ## История версий
 
+- **[0.180.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.180.1)** (27.12.2026) — В справочнике товаров появились характеристики, которые есть у продавца Rozetka; У ручек и стержней появилась «Толщина линии письма».
 - **[0.180.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.180.0)** (27.12.2026) — Сайт готов выписывать накладную «Новой Почты» без двойных ТТН и без зависшего «Выписываем…»; Названия товаров точнее.
 - **[0.179.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.179.0)** (27.12.2026) — Google видит больше заказов и учится на настоящих покупках; Лента Google говорит покупателю правду; Просьба оставить отзыв уходит после вручения заказа; Видно, куда уходят деньги Performance Max.
 - **[0.178.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.178.2)** (27.12.2026) — В перерыв в работе реклама не встаёт на паузу, а идёт с малым бюджетом.
@@ -299,7 +300,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.180.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.180.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.180.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.180.1), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
