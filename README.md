@@ -1,32 +1,39 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.178.2 (27.12.2026)
+## Последняя версия: 0.179.0 (27.12.2026)
 
-**Скачать полный пакет:** [SHPURA-production-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-production-0.178.2.zip) (36,4 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-production-0.179.0.zip) (36,5 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.178.1 | [SHPURA-update-0.178.1-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.178.1-to-0.178.2.zip) (3,4 МБ) |
-| 0.178.0 | [SHPURA-update-0.178.0-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.178.0-to-0.178.2.zip) (4,1 МБ) |
-| 0.176.0 | [SHPURA-update-0.176.0-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.176.0-to-0.178.2.zip) (16,4 МБ) |
-| 0.175.4 | [SHPURA-update-0.175.4-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.175.4-to-0.178.2.zip) (16,4 МБ) |
-| 0.175.3 | [SHPURA-update-0.175.3-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.175.3-to-0.178.2.zip) (16,4 МБ) |
-| 0.175.2 | [SHPURA-update-0.175.2-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.175.2-to-0.178.2.zip) (16,4 МБ) |
-| 0.175.1 | [SHPURA-update-0.175.1-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.175.1-to-0.178.2.zip) (16,4 МБ) |
-| 0.175.0 | [SHPURA-update-0.175.0-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.175.0-to-0.178.2.zip) (16,4 МБ) |
-| 0.174.0 | [SHPURA-update-0.174.0-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.174.0-to-0.178.2.zip) (16,4 МБ) |
-| 0.173.5 | [SHPURA-update-0.173.5-to-0.178.2.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.178.2/SHPURA-update-0.173.5-to-0.178.2.zip) (16,4 МБ) |
+| 0.178.2 | [SHPURA-update-0.178.2-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.178.2-to-0.179.0.zip) (4,5 МБ) |
+| 0.178.1 | [SHPURA-update-0.178.1-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.178.1-to-0.179.0.zip) (4,5 МБ) |
+| 0.178.0 | [SHPURA-update-0.178.0-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.178.0-to-0.179.0.zip) (4,6 МБ) |
+| 0.176.0 | [SHPURA-update-0.176.0-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.176.0-to-0.179.0.zip) (16,5 МБ) |
+| 0.175.4 | [SHPURA-update-0.175.4-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.175.4-to-0.179.0.zip) (16,5 МБ) |
+| 0.175.3 | [SHPURA-update-0.175.3-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.175.3-to-0.179.0.zip) (16,5 МБ) |
+| 0.175.2 | [SHPURA-update-0.175.2-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.175.2-to-0.179.0.zip) (16,5 МБ) |
+| 0.175.1 | [SHPURA-update-0.175.1-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.175.1-to-0.179.0.zip) (16,5 МБ) |
+| 0.175.0 | [SHPURA-update-0.175.0-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.175.0-to-0.179.0.zip) (16,5 МБ) |
+| 0.174.0 | [SHPURA-update-0.174.0-to-0.179.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.179.0/SHPURA-update-0.174.0-to-0.179.0.zip) (16,4 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.178.2
+## Что нового в 0.179.0
 
-**В перерыв в работе реклама не встаёт на паузу, а идёт с малым бюджетом.** На дни, когда магазин не принимает заказы, сайт сам снижает дневной бюджет рекламных кампаний до суммы из настройки «Бюджет в перерыв» (по умолчанию 1 ₴). С даты приёма заказов он сам возвращает прежний бюджет, если его не меняли и это укладывается в предел суммы бюджетов, иначе предлагает вернуть человеку. Кампания не теряет накопленное обучение, и после праздников её не нужно включать вручную. Чтобы на перерыв снова ставить рекламу на паузу, в настройке ставится 0.
+**Google видит больше заказов и учится на настоящих покупках.** Сайт умеет сам передавать в Google оформленные заказы с рекламы: по метке клика, без телефона, почты и имени покупателя, каждый заказ один раз. Быстрый заказ теперь тоже сохраняет, с какой рекламы пришёл человек. Отправка включается настройкой на экране «Реклама → Настройки» и до этого ничего не шлёт. Номер товара в событиях сайта совпадает с номером в ленте Google, поэтому Google связывает просмотр, корзину и покупку с тем же товаром.
+
+**Лента Google говорит покупателю правду.** В ленте указан порог бесплатной доставки, условия возврата и код производителя без кода нашего склада. Описание раздела говорит «в наличии» только о том, что действительно есть.
+
+**Просьба оставить отзыв уходит после вручения заказа.** Раньше она ждала, пока человек сам откроет форму отзыва, и почти никому не приходила. Письмо идёт прежним рекламным потоком: с согласием, отпиской и недельным пределом.
+
+**Видно, куда уходят деньги Performance Max.** Новый отчёт показывает расход и результат кампании по дням. Смена стратегии ставок — денежное действие, его делает человек с правом «деньги». В рекламу раздела попадают только допущенные товары раздела, а «весь ассортимент» не теряет ни одного товара.
 
 ## История версий
 
+- **[0.179.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.179.0)** (27.12.2026) — Google видит больше заказов и учится на настоящих покупках; Лента Google говорит покупателю правду; Просьба оставить отзыв уходит после вручения заказа; Видно, куда уходят деньги Performance Max.
 - **[0.178.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.178.2)** (27.12.2026) — В перерыв в работе реклама не встаёт на паузу, а идёт с малым бюджетом.
 - **[0.178.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.178.1)** (27.12.2026) — Дату окончания рекламной кампании можно снять из админки.
 - **[0.178.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.178.0)** (26.12.2026) — Вторая накладная и второй номер счёта не появляются при сбое; Описания товаров снова составляются; Цвет в названии — в роде главного слова и у разделов без типа; Кнопки карточки в Telegram меняются после решения; ТТН: одна выписка на заказ за раз во всех действиях с отправлением.
@@ -295,7 +302,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.178.2](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.178.2), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.179.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.179.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
