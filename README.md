@@ -1,36 +1,33 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.195.0 (01.01.2027)
+## Последняя версия: 0.196.0 (01.01.2027)
 
-**Скачать полный пакет:** [SHPURA-production-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-production-0.195.0.zip) (40,8 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-production-0.196.0.zip) (40,9 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.194.0 | [SHPURA-update-0.194.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.194.0-to-0.195.0.zip) (4,0 МБ) |
-| 0.193.1 | [SHPURA-update-0.193.1-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.193.1-to-0.195.0.zip) (4,1 МБ) |
-| 0.193.0 | [SHPURA-update-0.193.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.193.0-to-0.195.0.zip) (4,1 МБ) |
-| 0.192.1 | [SHPURA-update-0.192.1-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.192.1-to-0.195.0.zip) (5,6 МБ) |
-| 0.192.0 | [SHPURA-update-0.192.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.192.0-to-0.195.0.zip) (5,6 МБ) |
-| 0.191.0 | [SHPURA-update-0.191.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.191.0-to-0.195.0.zip) (6,0 МБ) |
-| 0.190.0 | [SHPURA-update-0.190.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.190.0-to-0.195.0.zip) (6,1 МБ) |
-| 0.189.0 | [SHPURA-update-0.189.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.189.0-to-0.195.0.zip) (6,2 МБ) |
-| 0.187.2 | [SHPURA-update-0.187.2-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.187.2-to-0.195.0.zip) (6,4 МБ) |
-| 0.186.0 | [SHPURA-update-0.186.0-to-0.195.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.195.0/SHPURA-update-0.186.0-to-0.195.0.zip) (8,2 МБ) |
+| 0.195.0 | [SHPURA-update-0.195.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.195.0-to-0.196.0.zip) (4,4 МБ) |
+| 0.194.0 | [SHPURA-update-0.194.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.194.0-to-0.196.0.zip) (4,7 МБ) |
+| 0.193.1 | [SHPURA-update-0.193.1-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.193.1-to-0.196.0.zip) (4,8 МБ) |
+| 0.193.0 | [SHPURA-update-0.193.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.193.0-to-0.196.0.zip) (4,8 МБ) |
+| 0.192.1 | [SHPURA-update-0.192.1-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.192.1-to-0.196.0.zip) (5,9 МБ) |
+| 0.192.0 | [SHPURA-update-0.192.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.192.0-to-0.196.0.zip) (5,9 МБ) |
+| 0.191.0 | [SHPURA-update-0.191.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.191.0-to-0.196.0.zip) (6,3 МБ) |
+| 0.190.0 | [SHPURA-update-0.190.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.190.0-to-0.196.0.zip) (6,5 МБ) |
+| 0.189.0 | [SHPURA-update-0.189.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.189.0-to-0.196.0.zip) (6,6 МБ) |
+| 0.187.2 | [SHPURA-update-0.187.2-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.187.2-to-0.196.0.zip) (6,8 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.195.0
+## Что нового в 0.196.0
 
-**Вместо закончившегося товара предлагается подходящий.** Замена подбирается по типу и характеристикам — формат, толщина, цвет, — а уже потом по цене. Бумага А3 больше не встаёт перед А4. Помощник-продавец подбирает замену по тому же правилу.
-
-**Главная открывается быстрее при переходах по сайту.** Сразу строится то, что видно на экране, остальное — следом. По кнопке «назад» главная открывается на том же месте. Первое открытие строится целиком, как раньше, и больше не спрашивает у сервера то, что уже пришло вместе со страницей.
-
-**Новинки на Prom попадают в свои группы.** Prom узнаёт группу по номеру раздела из файла и помнит номера прежнего магазина. Теперь файл для Prom называет прежние номера, и ручка не оказывается в «Бумаге офисной». Раздел площадки и комиссия не меняются.
+**Украинская карточка — перевод русской, а не её копия.** Новинка ждёт перевода черновиком и показывается сама; если перевод не получается, приходит один вопрос в очередь решений. Русский текст не попадает в украинские название, описание, характеристики и адрес. Переписанный русский текст ставит перевод заново, набранное человеком программа не переписывает.
 
 ## История версий
 
+- **[0.196.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.196.0)** (01.01.2027) — Украинская карточка — перевод русской, а не её копия.
 - **[0.195.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.195.0)** (01.01.2027) — Вместо закончившегося товара предлагается подходящий; Главная открывается быстрее при переходах по сайту; Новинки на Prom попадают в свои группы.
 - **[0.194.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.194.0)** (01.01.2027) — Поиск сначала показывает то, что можно купить; Товар без остатка ведёт к похожим в наличии; Путь к корзине на телефоне не закрыт; Стоимость доставки названа до оформления; В «серии» товара остаются товары одного вида; Сверка заказов с Prom сохраняет сделанное.
 - **[0.193.1](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.193.1)** (31.12.2026) — Товары попадают в свой раздел ROZETKA; Prom и ROZETKA получают полное описание товара; Покупатель не видит служебных названий характеристик; Подбор адресов рассылки занимает доли секунды; Новинка с предположительным разделом больше не ждёт человека.
@@ -320,7 +317,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.195.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.195.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.196.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.196.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
