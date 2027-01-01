@@ -1,32 +1,39 @@
 # SHPURA — выпуски для обновления сайтов
 
-## Последняя версия: 0.196.0 (01.01.2027)
+## Последняя версия: 0.197.0 (01.01.2027)
 
-**Скачать полный пакет:** [SHPURA-production-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-production-0.196.0.zip) (40,9 МБ) — для новой установки магазина мастером.
+**Скачать полный пакет:** [SHPURA-production-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-production-0.197.0.zip) (40,9 МБ) — для новой установки магазина мастером.
 
 **Обновить работающий сайт** — скачивать ничего не нужно: в админке «Система → Обновление» сайт сам покажет «Доступна версия» и поставит её кнопкой «Установить». Файл из таблицы нужен, только если сайт не может связаться с GitHub или стоит на версии старше 0.23.1.
 
 | Версия на сайте сейчас | Файл обновления |
 |---|---|
-| 0.195.0 | [SHPURA-update-0.195.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.195.0-to-0.196.0.zip) (4,4 МБ) |
-| 0.194.0 | [SHPURA-update-0.194.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.194.0-to-0.196.0.zip) (4,7 МБ) |
-| 0.193.1 | [SHPURA-update-0.193.1-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.193.1-to-0.196.0.zip) (4,8 МБ) |
-| 0.193.0 | [SHPURA-update-0.193.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.193.0-to-0.196.0.zip) (4,8 МБ) |
-| 0.192.1 | [SHPURA-update-0.192.1-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.192.1-to-0.196.0.zip) (5,9 МБ) |
-| 0.192.0 | [SHPURA-update-0.192.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.192.0-to-0.196.0.zip) (5,9 МБ) |
-| 0.191.0 | [SHPURA-update-0.191.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.191.0-to-0.196.0.zip) (6,3 МБ) |
-| 0.190.0 | [SHPURA-update-0.190.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.190.0-to-0.196.0.zip) (6,5 МБ) |
-| 0.189.0 | [SHPURA-update-0.189.0-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.189.0-to-0.196.0.zip) (6,6 МБ) |
-| 0.187.2 | [SHPURA-update-0.187.2-to-0.196.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.196.0/SHPURA-update-0.187.2-to-0.196.0.zip) (6,8 МБ) |
+| 0.196.0 | [SHPURA-update-0.196.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.196.0-to-0.197.0.zip) (3,8 МБ) |
+| 0.195.0 | [SHPURA-update-0.195.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.195.0-to-0.197.0.zip) (4,5 МБ) |
+| 0.194.0 | [SHPURA-update-0.194.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.194.0-to-0.197.0.zip) (4,9 МБ) |
+| 0.193.1 | [SHPURA-update-0.193.1-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.193.1-to-0.197.0.zip) (4,9 МБ) |
+| 0.193.0 | [SHPURA-update-0.193.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.193.0-to-0.197.0.zip) (5,0 МБ) |
+| 0.192.1 | [SHPURA-update-0.192.1-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.192.1-to-0.197.0.zip) (5,9 МБ) |
+| 0.192.0 | [SHPURA-update-0.192.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.192.0-to-0.197.0.zip) (5,9 МБ) |
+| 0.191.0 | [SHPURA-update-0.191.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.191.0-to-0.197.0.zip) (6,4 МБ) |
+| 0.190.0 | [SHPURA-update-0.190.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.190.0-to-0.197.0.zip) (6,5 МБ) |
+| 0.189.0 | [SHPURA-update-0.189.0-to-0.197.0.zip](https://github.com/1s83gnsh/shpura-releases/releases/download/v0.197.0/SHPURA-update-0.189.0-to-0.197.0.zip) (6,6 МБ) |
 
 Версию на сайте видно в админке: «Система → Обновление», блок «Сейчас». Файл загружается там же: нажмите «Другой способ» (если сайт показывает новую версию) или «Установить из файла или по ссылке», на шаге «Откуда» выберите «Из файла ZIP».
 
-## Что нового в 0.196.0
+## Что нового в 0.197.0
 
-**Украинская карточка — перевод русской, а не её копия.** Новинка ждёт перевода черновиком и показывается сама; если перевод не получается, приходит один вопрос в очередь решений. Русский текст не попадает в украинские название, описание, характеристики и адрес. Переписанный русский текст ставит перевод заново, набранное человеком программа не переписывает.
+**Риддик отчитывается в Telegram.** После прохода приходит одно сообщение «Было → Стало» с кнопками «Другой вариант» и «Вернуть как было»; ночные правки приходят утром. Правки, сделанные до обновления, не присылаются.
+
+**Вышедшую статью можно попросить доработать.** Пишете, что не так, — сотрудник переписывает. До готовности и при неудаче на сайте остаётся прежний текст.
+
+**Проверка статей стала честнее.** Возврат, оплата и доставка сверяются с настройками магазина, а не с чужими сайтами. Страница о другом товаре больше не считается источником. Незаконченная проверка продолжается с того же места и не называется сбоем. У вышедшей статьи нет слов «осталось ваше одобрение», а доля «Вовремя» не бывает больше 100 %.
+
+**Украинские слова поставщика не попадают в русскую карточку.** Раньше украинское слово узнавалось только по буквам «і, ї, є, ґ», и «Фломастери» проходили как русские. Незнакомое слово ждёт перевода и само записывается в обе карточки. После правки русской характеристики украинская обновляется сама, набранное человеком не меняется. Слова, одинаковые в двух языках, больше не помечаются ошибкой.
 
 ## История версий
 
+- **[0.197.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.197.0)** (01.01.2027) — Риддик отчитывается в Telegram; Вышедшую статью можно попросить доработать; Проверка статей стала честнее; Украинские слова поставщика не попадают в русскую карточку.
 - **[0.196.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.196.0)** (01.01.2027) — Украинская карточка — перевод русской, а не её копия.
 - **[0.195.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.195.0)** (01.01.2027) — Вместо закончившегося товара предлагается подходящий; Главная открывается быстрее при переходах по сайту; Новинки на Prom попадают в свои группы.
 - **[0.194.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.194.0)** (01.01.2027) — Поиск сначала показывает то, что можно купить; Товар без остатка ведёт к похожим в наличии; Путь к корзине на телефоне не закрыт; Стоимость доставки названа до оформления; В «серии» товара остаются товары одного вида; Сверка заказов с Prom сохраняет сделанное.
@@ -317,7 +324,7 @@
 
 ## Почему файлов нет в списке вверху страницы
 
-Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.196.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.196.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
+Список вверху (`LICENSE`, `README.md`) — это сам репозиторий, то есть тексты. Пакеты весят десятки мегабайт и у каждой версии свои, поэтому GitHub хранит их отдельно — как вложения к письму — на странице выпуска ([версия 0.197.0](https://github.com/1s83gnsh/shpura-releases/releases/tag/v0.197.0), блок «Assets» внизу). Ссылки выше ведут прямо на эти вложения: нажали — и браузер скачивает файл. Все версии — на странице [Releases](https://github.com/1s83gnsh/shpura-releases/releases).
 
 ## Можно ли доверять файлам
 
